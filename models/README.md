@@ -8,7 +8,7 @@ This decision is due to:
 
 ### Access Request
 The models may be shared for **research and academic purposes** upon request.  
-Please open an issue on this repository or contact: `hamza.ghitri.edu@gmail.com`.
+Update: The trained model weights are currently not publicly available. The models are under confidentiality as the associated research work is currently under journal review.
 
 ### Reproducibility
-To ensure transparency, users are encouraged to reproduce the results by following the methodology described in the project documentation and the upcoming research article (link will be provided).
+To ensure transparency, users are encouraged to reproduce the results by following the methodology described in the project documentation and research preprint (https://doi.org/10.31224/7303).
